@@ -1,0 +1,38 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/block.json",
+    "apiVersion": 2,
+    "name": "ha-blocks/hero-image",
+    "title": "Hero Section",
+    "category": "ha-blocks",
+    "icon": "cover-image",
+    "description": "Heal Again hero section",
+    "keywords": ["hero", "header"],
+    "version": "1",
+    "textdomain": "ha-blocks",
+    "attributes": { 
+        "imageUrl": {
+            "type": "string"
+        }
+     },
+     "supports": {
+        "align": [ "wide", "full" ],
+        "__experimentalLayout": true,
+		"__experimentalOnEnter": true,
+		"__experimentalSettings": true,
+        "__experimentalExposeControlsToChildren": true,
+        "spacing": {
+			"margin": [ "top", "bottom" ],
+			"padding": true,
+			"blockGap": true,
+			"__experimentalDefaultControls": {
+				"padding": true,
+				"blockGap": true
+			}
+		},
+		"layout": {
+			"allowSizingOnChildren": true
+		}
+    },
+     "editorScript": "file:./index.js",
+     "style": "file:./index.css"
+}

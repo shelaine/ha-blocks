@@ -1,0 +1,30 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/block.json",
+    "apiVersion": 2,
+    "name": "ha-blocks/ha-footer",
+    "title": "Heal Again Footer",
+    "category": "ha-blocks",
+    "icon": "layout",
+    "description": "Heal Again Custom Footer",
+    "keywords": ["menu", "footer"],
+    "version": "1",
+    "textdomain": "ha-blocks",
+    "attributes": { 
+        "copyright": {
+            "type": "string"
+        }
+     },
+     "supports": {
+        "__experimentalLayout": true,
+		"__experimentalOnEnter": true,
+		"__experimentalSettings": true,
+        "__experimentalExposeControlsToChildren": true,
+        "spacing": {
+			"margin": [ "top", "bottom" ],
+			"padding": true
+		}
+    },
+     "editorScript": "file:./index.js",
+     "style": "file:./index.css",
+     "viewScript": "file:./view.js"
+}

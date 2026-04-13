@@ -1,0 +1,30 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/block.json",
+    "apiVersion": 2,
+    "name": "ha-blocks/ha-products",
+    "title": "Heal Again Products",
+    "category": "ha-blocks",
+    "icon": "products",
+    "description": "Heal Again Custom Products Page",
+    "keywords": ["products", "shop", "woo", "sort"],
+    "version": "1",
+    "textdomain": "ha-blocks",
+    "attributes": { 
+        "logoImageUrl": {
+            "type": "string"
+        }
+     },
+     "supports": {
+        "__experimentalLayout": true,
+		"__experimentalOnEnter": true,
+		"__experimentalSettings": true,
+        "__experimentalExposeControlsToChildren": true,
+        "spacing": {
+			"margin": [ "top", "bottom" ],
+			"padding": true
+		}
+    },
+     "editorScript": "file:./index.js",
+     "style": "file:./index.css",
+     "viewScript": "file:./view.js"
+}

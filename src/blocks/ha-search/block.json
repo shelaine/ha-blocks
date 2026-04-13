@@ -1,0 +1,29 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/block.json",
+    "apiVersion": 2,
+    "name": "ha-blocks/ha-search",
+    "title": "Heal Again Search",
+    "category": "ha-blocks",
+    "icon": "search",
+    "description": "Heal Again Custom Search",
+    "keywords": ["menu", "search"],
+    "version": "1",
+    "textdomain": "ha-blocks",
+    "attributes": { 
+        "background": {
+            "type": "string"
+        }
+     },
+     "supports": {
+        "__experimentalLayout": true,
+		"__experimentalOnEnter": true,
+		"__experimentalSettings": true,
+        "__experimentalExposeControlsToChildren": true,
+        "spacing": {
+			"margin": [ "top", "bottom" ],
+			"padding": true
+		}
+    },
+     "editorScript": "file:./index.js",
+     "style": "file:./index.css"
+}

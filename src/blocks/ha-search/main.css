@@ -1,0 +1,36 @@
+#search-form-page {
+    background: none;
+    border: none;
+    border-bottom: 2px solid white;
+    border-radius: 0;
+}
+
+#search-form-page input {
+    background: var(--wp--preset--color--ha-green);
+    font-size: 3rem;
+    color: #fff;
+    font-family: "var(--wp--preset--font-family--optima)";
+    
+}
+
+#search-form-page input::placeholder {
+    color: #fff;
+    opacity: 0.6;
+}
+
+#search-form-page input:focus,
+#search-form-page input:focus-visible {
+    border: 0px solid green;
+    outline: none;
+}
+
+#search-form-page button svg#search-icon {
+    fill: #fff;
+    width: 60px;
+    height: 60px;
+}
+
+#search-form-page button svg#search-icon:hover {
+    opacity: 0.6;
+}
+

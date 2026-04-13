@@ -1,0 +1,30 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/block.json",
+    "apiVersion": 2,
+    "name": "ha-blocks/ha-nav",
+    "title": "Heal Again Nav",
+    "category": "ha-blocks",
+    "icon": "menu",
+    "description": "Heal Again Custom Mega Menu Navigation",
+    "keywords": ["menu", "navigation", "nav"],
+    "version": "1",
+    "textdomain": "ha-blocks",
+    "attributes": { 
+        "logoImageUrl": {
+            "type": "string"
+        }
+     },
+     "supports": {
+        "__experimentalLayout": true,
+		"__experimentalOnEnter": true,
+		"__experimentalSettings": true,
+        "__experimentalExposeControlsToChildren": true,
+        "spacing": {
+			"margin": [ "top", "bottom" ],
+			"padding": true
+		}
+    },
+     "editorScript": "file:./index.js",
+     "style": "file:./index.css",
+     "viewScript": "file:./view.js"
+}

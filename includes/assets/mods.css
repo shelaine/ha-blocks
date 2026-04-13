@@ -1,0 +1,7 @@
+
+
+@media (max-width: 782px) {
+    .reverse_columns_mobile {
+        flex-direction: column-reverse;
+    }
+}
